@@ -1,6 +1,8 @@
 # Overview
 
-VO LifeCycle is a Value Object lifecycle framework.
+VO LifeCycle is a Value Object lifecycle framework. This framework allow us to manage all value object's state's transitions in a single configuration file.
+
+This framework is still under construction...
 
 # Maven dependency
 
