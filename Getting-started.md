@@ -12,6 +12,6 @@ This framework is still under construction...
         <version>${vo-lifecycle.version}</version>
     </dependency>
 
-# Spring integration
+# Spring integration sample
 
 _In progress_
