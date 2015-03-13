@@ -1,6 +1,6 @@
 # Overview
 
-VO LifeCycle is a value object lifecycle framework. This framework can be used to manage all value object's state's transitions in a single configuration file.
+VO LifeCycle is a value object lifecycle framework. This framework can be used to manage all value object's state's transitions and validations in a single configuration file.
 
 This framework is still under construction...
 
