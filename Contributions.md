@@ -2,7 +2,7 @@
 
 First of all, you need to be allowed to commit in the mvn-repo branch.
 
-Add or edit your .m2/settings.xml file as follow:
+Then, add or edit your .m2/settings.xml file as follow:
 
     <!-- NOTE: MAKE SURE THAT settings.xml IS NOT READABLE BY OTHERS! -->
     <settings>
