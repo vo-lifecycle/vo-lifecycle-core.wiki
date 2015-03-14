@@ -1,6 +1,6 @@
 # Maven deployment
 
-Add or edit your .m2/settings.xml file as follow ::
+Add or edit your .m2/settings.xml file as follow:
 
     <!-- NOTE: MAKE SURE THAT settings.xml IS NOT WORLD READABLE! -->
     <settings>
@@ -13,6 +13,6 @@ Add or edit your .m2/settings.xml file as follow ::
         </servers>
     </settings>
 
-Then, you can checkout the project and launch the following maven goals ::
+Then, you can checkout the project and launch the following maven goals:
 
     mvn clean deploy
