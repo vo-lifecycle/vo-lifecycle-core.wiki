@@ -12,7 +12,7 @@ This framework can also be used to save value object changes with the following 
 * State out (state after transition)
 
 Finally this framework can also be used to save other events with the following informations:
-* Actor which is responsible of this event
+* Actor which is responsible of the event
 * Date of event
 * Value object (which is affected by the event) id
 * Value object (which is affected by the event) type
