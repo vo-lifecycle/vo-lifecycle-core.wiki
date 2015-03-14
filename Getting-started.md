@@ -21,6 +21,6 @@ JDK 1.7 and more
         <version>${vo-lifecycle.version}</version>
     </dependency>
 
-# Spring integration sample
+# Spring integration
 
 _In progress_
