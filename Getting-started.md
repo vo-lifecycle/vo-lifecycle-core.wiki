@@ -4,6 +4,10 @@ VO LifeCycle is a value object lifecycle framework. This framework can be used t
 
 This framework is still under construction...
 
+# JDK Version
+
+JDK 1.7 and more
+
 # Maven dependency
 
     <dependency>
