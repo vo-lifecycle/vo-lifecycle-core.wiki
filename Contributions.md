@@ -17,4 +17,4 @@ Then, add or edit your .m2/settings.xml file as follow:
 
 Then, you can checkout the project and launch the following maven goals:
 
-    mvn clean deploy
+    mvn deploy
