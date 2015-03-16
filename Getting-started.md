@@ -1,9 +1,9 @@
 # Table of content
 
-* [Maven repository](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#table-of-content)
+* [Table of content](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#table-of-content)
 * [Maven repository](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#maven-repository)
 * [Maven dependency](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#maven-dependency)
-* [Maven dependency](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#main-components)
+* [Main components](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#main-components)
 * [Spring integration sample](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#spring-integration-sample)
 
 # Maven repository
