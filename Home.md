@@ -2,6 +2,7 @@
 
 * [Table of content](https://github.com/idrissneumann/vo-lifecycle/wiki#table-of-content)
 * [Overview](https://github.com/idrissneumann/vo-lifecycle/wiki#overview)
+* [License](https://github.com/idrissneumann/vo-lifecycle/wiki#license)
 * [See also](https://github.com/idrissneumann/vo-lifecycle/wiki#see-also)
 
 # Overview
