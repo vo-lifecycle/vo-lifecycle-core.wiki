@@ -50,6 +50,7 @@
         - Date of change
         - State in (state before transition)
         - State out (state after transition)
+    + `Log4jLifeCycleChangeSaverImpl`: this class is the default used implementation of `LifeCycleChangeSaver` (with a log4j debug trace only).
 * `org.volifecycle.transco` components: 
     + `TranscoImpl`: this class is an implementation of `java.util.map` which allow us to use a two-way hash table.
 * `org.volifecycle.event` components:
