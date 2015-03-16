@@ -1,7 +1,9 @@
 # Table of content
 
+* [Maven repository](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#table-of-content)
 * [Maven repository](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#maven-repository)
 * [Maven dependency](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#maven-dependency)
+* [Maven dependency](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#main-components)
 * [Spring integration sample](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#spring-integration-sample)
 
 # Maven repository
@@ -27,10 +29,10 @@
 </dependency>
 ```
 
-# Components
+# Main components
 
 * `LifeCycleCheckerImpl`: this class is an abstract class which can be extended in order to write a validation states changes condition ;
-* `LifeCycleManagerImpl` 
+* `LifeCycleManagerImpl`: this class is a bean which can be instantiate with a list of `LifeCycleStateImpl`;
 
 # Spring integration sample
 
