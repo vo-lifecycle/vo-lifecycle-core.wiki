@@ -6,16 +6,18 @@ Then, you must build all available versions in your target directory.
 
 Then, add or edit your .m2/settings.xml file as follow:
 
-    <!-- NOTE: MAKE SURE THAT settings.xml IS NOT READABLE BY OTHERS! -->
-    <settings>
-        <servers>
-            <server>
-                <id>github</id>
-                <username>{your github login}</username>
-                <password>{your github password}</password>
-            </server>
-        </servers>
-    </settings>
+```xml
+<!-- NOTE: MAKE SURE THAT settings.xml IS NOT READABLE BY OTHERS! -->
+<settings>
+    <servers>
+        <server>
+            <id>github</id>
+            <username>{your github login}</username>
+            <password>{your github password}</password>
+        </server>
+    </servers>
+</settings>
+```
 
 Then, you can checkout the project and launch the following maven goals:
 
