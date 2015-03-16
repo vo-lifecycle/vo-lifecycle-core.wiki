@@ -42,7 +42,7 @@
     + `LifeCycleTransitionImpl`: this class is a bean which represents a transition (change of a state to another) with a target state and a collection of `LifeCycleCheckerImpl`;
     + `LifeCycleStateImpl`: this class is a bean which represents a value object state and which can be instantiated with a collection of `LifeCycleTransitionImpl`;
     + `LifeCycleManagerImpl`: this class is a bean which can be instantiated with a collection of `LifeCycleStateImpl` and which can be used to run a requested transition;
-    + `LifeCycleChangeSaver`: this interface should be implemented in order to save success transition with the following informations:
+    + `LifeCycleChangeSaver`: this interface should be implemented in order to save success transition with the following information:
         - LifeCycle id
         - Transition id
         - Value object id
@@ -54,7 +54,7 @@
 * `org.volifecycle.transco` components: 
     + `TranscoImpl`: this class is an implementation of `java.util.map` which allow us to use a two-way hash table.
 * `org.volifecycle.event` components:
-    + `EventManager`: this interface should be implemented in order to save some event (validation failure for example) with the following informations:
+    + `EventManager`: this interface should be implemented in order to save some event (validation failure for example) with the following information:
         - Actor which is responsible of this event
         - Date of event
         - Value object (which is affected by the event) id
