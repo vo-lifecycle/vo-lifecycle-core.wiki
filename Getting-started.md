@@ -87,8 +87,8 @@ JDK 1.7 and more
         
          <bean id="dcLifeCycleManager" class="org.volifecycle.lifecycle.impl.LifeCycleManagerImpl">
             <!-- Id and description -->
-            <property name="id" value="DC_LIFECYCLE" />
-            <property name="description" value="Cycle de vie de la commande" />
+            <property name="id" value="VO1_LIFECYCLE" />
+            <property name="description" value="VO1 Lifecycle" />
             
             <!-- Lifecycle's state -->
             <property name="statesById">
