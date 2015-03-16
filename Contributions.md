@@ -1,3 +1,8 @@
+# Table of content
+
+* [Table of content](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions#table-of-content)
+* [Maven deployment](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions#maven-deployment)
+
 # Maven deployment
 
 First of all, you need to be allowed to commit in the mvn-repo branch.
