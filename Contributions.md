@@ -9,7 +9,7 @@ First of all, you need to be allowed to commit in the mvn-repo branch.
 
 Then, you must build all available versions in your target directory.
 
-Then, add or edit your .m2/settings.xml file as follow:
+Then, you must add or edit your .m2/settings.xml file as follow:
 
 ```xml
 <!-- NOTE: MAKE SURE THAT settings.xml IS NOT READABLE BY OTHERS! -->
