@@ -9,6 +9,7 @@
             <updatePolicy>always</updatePolicy>
         </snapshots>
     </repository>
+```
 
 # Maven dependency
 
