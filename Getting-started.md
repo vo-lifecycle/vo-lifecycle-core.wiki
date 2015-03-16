@@ -6,7 +6,9 @@
 * [Main components](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#main-components)
 * [Spring integration sample](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#spring-integration-sample)
 
-# Maven repository
+# Installation with maven
+
+## Maven repository
 
 ```xml
 <repository>
@@ -19,7 +21,7 @@
 </repository>
 ```
 
-# Maven dependency
+## Maven dependency
 
 ```xml
 <dependency>
@@ -29,12 +31,15 @@
 </dependency>
 ```
 
-# Main components
+# How to use
+
+## Main components
 
 * `LifeCycleCheckerImpl`: this class is an abstract class which can be extended in order to write a validation states changes condition;
 * `LifeCycleStateImpl`: this class is a bean which represent a value object state and which can be instantiate with a collection of `LifeCycleTransitionImpl`;
 * `LifeCycleManagerImpl`: this class is a bean which can be instantiate with a collection of `LifeCycleStateImpl` and wich can be used to run a requested transition;
-# Spring integration sample
+
+## Spring integration sample
 
 Here is a sample of single Spring configuration file to manage all state's transitions for a single kind of value object:
 
