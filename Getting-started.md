@@ -1,3 +1,9 @@
+# Table of content
+
+* [Maven repository](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#maven-repository)
+* [Maven dependency](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#maven-dependency)
+* [Spring integration sample](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#spring-integration-sample)
+
 # Maven repository
 
 ```xml
