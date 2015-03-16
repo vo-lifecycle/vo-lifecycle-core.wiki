@@ -42,7 +42,8 @@
     + `LifeCycleTransitionImpl`: this class is a bean which represent a transition (change of a state to another) with a target state and a collection of `LifeCycleCheckerImpl`;
     + `LifeCycleStateImpl`: this class is a bean which represent a value object state and which can be instantiate with a collection of `LifeCycleTransitionImpl`;
     + `LifeCycleManagerImpl`: this class is a bean which can be instantiate with a collection of `LifeCycleStateImpl` and which can be used to run a requested transition.
-* `org.volifecycle.transco`: this is an implementation of `java.util.map` which allow us to use a two-way hash table
+* `org.volifecycle.transco` components: 
+    + `TranscoImpl` this is an implementation of `java.util.map` which allow us to use a two-way hash table
 
 ## Spring integration sample
 
