@@ -29,7 +29,7 @@
 
 # Components
 
-* `LifeCycleCheckerImpl`: this class is an abstract which can be extended in order to write a validation states changes condition ;
+* `LifeCycleCheckerImpl`: this class is an abstract class which can be extended in order to write a validation states changes condition ;
 * `LifeCycleManagerImpl` 
 
 # Spring integration sample
