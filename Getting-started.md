@@ -43,7 +43,10 @@
     + `LifeCycleStateImpl`: this class is a bean which represent a value object state and which can be instantiate with a collection of `LifeCycleTransitionImpl`;
     + `LifeCycleManagerImpl`: this class is a bean which can be instantiate with a collection of `LifeCycleStateImpl` and which can be used to run a requested transition.
 * `org.volifecycle.transco` components: 
-    + `TranscoImpl` this is an implementation of `java.util.map` which allow us to use a two-way hash table
+    + `TranscoImpl`: this class is an implementation of `java.util.map` which allow us to use a two-way hash table.
+* `org.volifecycle.event` components:
+    + `EventManager`: this interface should be implemented in order to save some event (validation failure for example) in a database or something else;
+    + `Log4jEventManagerImpl`: this class is the default used implementation of `EventManager` (with a log4j debug trace only).
 
 ## Spring integration sample
 
