@@ -55,7 +55,7 @@
     + `TranscoImpl`: this class is an implementation of `java.util.map` which allow us to use a two-way hash table.
 * `org.volifecycle.event` components:
     + `EventManager`: this interface should be implemented in order to save some event (validation failure for example) with the following information:
-        - Actor which is responsible of this event
+        - Actor which is responsible for this event
         - Date of event
         - Value object (which is affected by the event) id
         - Value object (which is affected by the event) type
