@@ -1,5 +1,6 @@
 # Maven repository
 
+```xml
     <repository>
         <id>vo-lifecycle-mvn-repo</id>
         <url>https://raw.github.com/idrissneumann/vo-lifecycle/mvn-repo/</url>
