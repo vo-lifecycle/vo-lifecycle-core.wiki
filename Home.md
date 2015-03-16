@@ -16,6 +16,7 @@ This framework can be used in order to:
 
 # See also
 
+* [VO LifeCycle home page](http://idrissneumann.github.io/vo-lifecycle/)
 * [Getting started](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started)
 * [Contributions](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions)
 
