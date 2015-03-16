@@ -6,24 +6,13 @@
 
 # Overview
 
-VO LifeCycle is a value object lifecycle framework. This framework can be used to manage all value object's state's transitions and validations in a single configuration file.
+VO LifeCycle is a value object lifecycle framework. 
 
-This framework can also be used to save value object changes with the following informations:
-* LifeCycle id
-* Transition id
-* Value object id
-* Value object type
-* Date of change
-* State in (state before transition)
-* State out (state after transition)
-
-Finally this framework can also be used to save other events with the following informations:
-* Actor which is responsible of the event
-* Date of event
-* Value object (which is affected by the event) id
-* Value object (which is affected by the event) type
-* Type of event (failure, ...)
-* Custom message
+This framework can be used to:
+* Manage the state changes of a "business object" (or "value object") in a single configuration file;
+* Set (add or remove) validation conditions to change the value object states in that configuration file;
+* To intercept the events (failed or forced verification for example) to log this events in a database or something else;
+* To intercept the state changes chronologically in a database or something else.
 
 # See also
 
