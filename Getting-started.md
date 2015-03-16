@@ -53,7 +53,13 @@
 * `org.volifecycle.transco` components: 
     + `TranscoImpl`: this class is an implementation of `java.util.map` which allow us to use a two-way hash table.
 * `org.volifecycle.event` components:
-    + `EventManager`: this interface should be implemented in order to save some event (validation failure for example) in a database or something else;
+    + `EventManager`: this interface should be implemented in order to save some event (validation failure for example) with the following informations:
+        - Actor which is responsible of this event
+        - Date of event
+        - Value object (which is affected by the event) id
+        - Value object (which is affected by the event) type
+        - Type of event (failure, ...)
+        - Custom message
     + `Log4jEventManagerImpl`: this class is the default used implementation of `EventManager` (with a log4j debug trace only).
 
 ## Spring integration sample
