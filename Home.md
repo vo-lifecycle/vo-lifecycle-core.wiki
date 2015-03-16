@@ -1,4 +1,8 @@
-<toc>
+# Table of content
+
+* [Table of content](https://github.com/idrissneumann/vo-lifecycle/wiki#table-of-content)
+* [Overview](https://github.com/idrissneumann/vo-lifecycle/wiki#overview)
+* [See also](https://github.com/idrissneumann/vo-lifecycle/wiki#see-also)
 
 # Overview
 
