@@ -1,7 +1,3 @@
-# JDK Version
-
-JDK 1.7 and more
-
 # Maven repository
 
     <repository>
