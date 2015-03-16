@@ -14,6 +14,11 @@ This framework can be used in order to:
 * intercept the events (failed or forced verification for example) to log these events in a database or something else;
 * intercept the state changes chronologically in a database or something else.
 
+# License
+
+Apache License, Version 2.0 (the "License").
+You may obtain a copy of the License at [http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0).
+
 # See also
 
 * [VO LifeCycle download page](http://idrissneumann.github.io/vo-lifecycle/)
