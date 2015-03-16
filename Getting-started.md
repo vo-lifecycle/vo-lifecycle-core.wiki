@@ -39,8 +39,8 @@
 
 * `org.volifecycle.lifecycle` components:
     + `LifeCycleCheckerImpl`: this class is an abstract class which can be extended in order to write a validation states changes condition;
-    + `LifeCycleTransitionImpl`: this class is a bean which represent a transition (change of a state to another) with a target state and a collection of `LifeCycleCheckerImpl`;
-    + `LifeCycleStateImpl`: this class is a bean which represent a value object state and which can be instantiate with a collection of `LifeCycleTransitionImpl`;
+    + `LifeCycleTransitionImpl`: this class is a bean which represents a transition (change of a state to another) with a target state and a collection of `LifeCycleCheckerImpl`;
+    + `LifeCycleStateImpl`: this class is a bean which represents a value object state and which can be instantiate with a collection of `LifeCycleTransitionImpl`;
     + `LifeCycleManagerImpl`: this class is a bean which can be instantiate with a collection of `LifeCycleStateImpl` and which can be used to run a requested transition;
     + `LifeCycleChangeSaver`: this interface should be implemented in order to save success transition with the following informations:
         - LifeCycle id
