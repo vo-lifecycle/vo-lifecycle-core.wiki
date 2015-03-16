@@ -27,6 +27,11 @@
 </dependency>
 ```
 
+# Components
+
+* `LifeCycleCheckerImpl`: this class is an abstract which can be extended in order to write a validation states changes condition ;
+* `LifeCycleManagerImpl` 
+
 # Spring integration sample
 
 Here is a sample of single Spring configuration file to manage all state's transitions for a single kind of value object:
