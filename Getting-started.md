@@ -85,7 +85,7 @@ JDK 1.7 and more
         
         <!-- Lifecycle managers declaration -->
         
-         <bean id="dcLifeCycleManager" class="org.volifecycle.lifecycle.impl.LifeCycleManagerImpl">
+         <bean id="vo1LifeCycleManager" class="org.volifecycle.lifecycle.impl.LifeCycleManagerImpl">
             <!-- Id and description -->
             <property name="id" value="VO1_LIFECYCLE" />
             <property name="description" value="VO1 Lifecycle" />
