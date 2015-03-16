@@ -17,9 +17,9 @@
         <version>${vo-lifecycle.version}</version>
     </dependency>
 
-# Spring integration
+# Spring integration sample
 
-Here is an example of single Spring configuration file to manage all state's transitions for a single kind of value object:
+Here is a sample of single Spring configuration file to manage all state's transitions for a single kind of value object:
 
     <?xml version="1.0" encoding="UTF-8"?>
     <beans xmlns="http://www.springframework.org/schema/beans" xmlns:context="http://www.springframework.org/schema/context" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -32,7 +32,7 @@ Here is an example of single Spring configuration file to manage all state's tra
             <property name="map">
                 <map key-type="java.lang.String" value-type="java.lang.String">
                     <entry key="STATE1" value="{id in database}" />
-    				<entry key="STATE2" value="{id in database}" />
+                    <entry key="STATE2" value="{id in database}" />
                 </map>
             </property>
         </bean>
