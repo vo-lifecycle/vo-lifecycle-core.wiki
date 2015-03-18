@@ -8,7 +8,7 @@
 * Start eclipse
 * Select `File > Import > Git > Projects from Git > Clone URI`
 * Put the following URI on the URI field: https://github.com/idrissneumann/vo-lifecycle/
-* If you don't have github user, keep the User and Password fields empty
+* If you don't have an allowed github user, keep the User and Password fields empty
 * Click on `Next > Next`
 * Choose `Import as general project`
 * Click on `Finish`
