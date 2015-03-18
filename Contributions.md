@@ -3,6 +3,17 @@
 * [Table of content](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions#table-of-content)
 * [Maven deployment](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions#maven-deployment)
 
+# Importing the project with Eclipse
+
+* Start eclipse
+* Select `File > Import > Git > Projects from Git > Clone URI`
+* Put the following URI on the URI field: https://github.com/idrissneumann/vo-lifecycle/
+* If you don't have github user, keep the User and Password fields empty
+* Click on `Next > Next`
+* Choose `Import as general project`
+* Click on `Finish`
+* Click right on vo-lifecycle project, the select `Configure > convert to Maven project`
+
 # Maven deployment
 
 First of all, you need to be allowed to commit in the mvn-repo branch.
