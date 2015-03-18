@@ -1,6 +1,7 @@
 # Table of content
 
 * [Table of content](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions#table-of-content)
+* [Importing the project with Eclipse](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions#table-of-content)
 * [Maven deployment](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions#maven-deployment)
 
 # Importing the project with Eclipse
