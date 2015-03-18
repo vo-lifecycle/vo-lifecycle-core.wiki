@@ -13,7 +13,7 @@
 * Click on `Next > Next`
 * Choose `Import as general project`
 * Click on `Finish`
-* Click right on vo-lifecycle project, the select `Configure > convert to Maven project`
+* Click right on vo-lifecycle project, then select `Configure > convert to Maven project`
 
 # Maven deployment
 
