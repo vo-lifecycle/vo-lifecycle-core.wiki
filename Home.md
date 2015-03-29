@@ -15,11 +15,6 @@ This framework can be used in order to:
 * intercept the events (failed or forced verification for example) to log these events in a database or something else;
 * intercept the state changes chronologically in a database or something else.
 
-# Versions available
-
-* 0.0.1-SNAPSHOT
-* 1.0.0 (RELEASE)
-
 # License
 
 Apache License, Version 2.0 (the "License").
