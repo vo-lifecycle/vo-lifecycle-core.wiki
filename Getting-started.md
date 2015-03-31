@@ -38,11 +38,11 @@
 ## Main components
 
 * `org.volifecycle.lifecycle` components:
-    + `LifeCycleCheckerImpl`: this class is an abstract class which can be extended in order to write a validation state change condition;
-    + `LifeCycleTransitionImpl`: this class is a bean which represents a transition (change of one state to another) with a target state and a collection of `LifeCycleCheckerImpl`;
-    + `LifeCycleStateImpl`: this class is a bean which represents a value object state and which can be instantiated with a collection of `LifeCycleTransitionImpl`;
-    + `LifeCycleManagerImpl`: this class is a bean which can be instantiated with a collection of `LifeCycleStateImpl` and which can be used to run a requested transition;
-    + `LifeCycleChangeSaver`: this interface should be implemented in order to save success transition with the following information:
+    + `LifeCycleCheckerImpl` (1.0.0): this class is an abstract class which can be extended in order to write a validation state change condition;
+    + `LifeCycleTransitionImpl` (1.0.0): this class is a bean which represents a transition (change of one state to another) with a target state and a collection of `LifeCycleCheckerImpl`;
+    + `LifeCycleStateImpl` (1.0.0): this class is a bean which represents a value object state and which can be instantiated with a collection of `LifeCycleTransitionImpl`;
+    + `LifeCycleManagerImpl` (1.0.0): this class is a bean which can be instantiated with a collection of `LifeCycleStateImpl` and which can be used to run a requested transition;
+    + `LifeCycleChangeSaver` (1.0.0): this interface should be implemented in order to save success transition with the following information:
         - LifeCycle id
         - Transition id
         - Value object id
@@ -50,18 +50,18 @@
         - Date of change
         - State in (state before transition)
         - State out (state after transition)
-    + `Log4jLifeCycleChangeSaverImpl`: this class is the default used implementation of `LifeCycleChangeSaver` (with a log4j debug trace only).
+    + `Log4jLifeCycleChangeSaverImpl` (1.0.0): this class is the default used implementation of `LifeCycleChangeSaver` (with a log4j debug trace only).
 * `org.volifecycle.transco` components: 
-    + `TranscoImpl`: this class is an implementation of `java.util.map` which allow us to use a two-way hash table.
+    + `TranscoImpl` (1.0.0): this class is an implementation of `java.util.map` which allow us to use a two-way hash table.
 * `org.volifecycle.event` components:
-    + `EventManager`: this interface should be implemented in order to save some event (validation failure for example) with the following information:
+    + `EventManager` (1.0.0): this interface should be implemented in order to save some event (validation failure for example) with the following information:
         - Actor which is responsible for this event
         - Date of event
         - Value object (which is affected by the event) id
         - Value object (which is affected by the event) type
         - Type of event (failure, ...)
         - Custom message
-    + `Log4jEventManagerImpl`: this class is the default used implementation of `EventManager` (with a log4j debug trace only).
+    + `Log4jEventManagerImpl` (1.0.0): this class is the default used implementation of `EventManager` (with a log4j debug trace only).
 
 ## Spring integration sample
 
