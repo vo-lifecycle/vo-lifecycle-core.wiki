@@ -64,13 +64,13 @@
         - Type of event (failure, ...)
         - Custom message
     + `Log4jEventManagerImpl` (1.0.0): this class is the default used implementation of `EventManager` (with a log4j debug trace only);
-    + `DiffDetectorImpl` (1.1.0) : this is a bean which can be instantiated in order to compare and save all differences between both versions of a value object (and his children) with an implementation of `EventManager`.
+    + `DiffDetectorImpl` (1.1.0-SNAPSHOT) : this is a bean which can be instantiated in order to compare and save all differences between both versions of a value object (and his children) with an implementation of `EventManager`.
 
 ## Spring integration sample
 
 ### Managing states's transitions for a value object
 
-Here is a sample of single Spring configuration file to manage all states's transitions for a single type of value object:
+Here is a sample of single Spring configuration file to manage all states's transitions for a single type of value object (available on 1.0.0 version):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -155,6 +155,8 @@ Here is a sample of single Spring configuration file to manage all states's tran
 ```
 
 ### Managing diff detector on both version of a value object
+
+Here is a sample of single Spring configuration file to manage diff detector on both version of a value object (available on 1.1.0-SNAPSHOT version):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
