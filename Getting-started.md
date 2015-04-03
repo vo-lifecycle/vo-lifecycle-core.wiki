@@ -61,7 +61,8 @@
         - Value object (which is affected by the event) type
         - Type of event (failure, ...)
         - Custom message
-    + `Log4jEventManagerImpl` (1.0.0): this class is the default used implementation of `EventManager` (with a log4j debug trace only).
+    + `Log4jEventManagerImpl` (1.0.0): this class is the default used implementation of `EventManager` (with a log4j debug trace only);
+    + `DiffDetectorImpl` (1.1.0) : this is a bean which can be instantiated in order to compare and save all differences between both versions of a value object with an implementation of `EventManager`.
 
 ## Spring integration sample
 
