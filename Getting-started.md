@@ -7,6 +7,8 @@
 * [How to use](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#how-to-use)
     + [Main components](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#main-components)
     + [Spring integration sample](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#spring-integration-sample)
+        - Managing states's transitions for a value object
+        - Managing diff detector on both version of a value object
 
 # Installation with maven
 
