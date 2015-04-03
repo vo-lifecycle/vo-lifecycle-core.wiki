@@ -62,7 +62,7 @@
         - Type of event (failure, ...)
         - Custom message
     + `Log4jEventManagerImpl` (1.0.0): this class is the default used implementation of `EventManager` (with a log4j debug trace only);
-    + `DiffDetectorImpl` (1.1.0) : this is a bean which can be instantiated in order to compare and save all differences between both versions of a value object with an implementation of `EventManager`.
+    + `DiffDetectorImpl` (1.1.0) : this is a bean which can be instantiated in order to compare and save all differences between both versions of a value object (and his children) with an implementation of `EventManager`.
 
 ## Spring integration sample
 
@@ -147,5 +147,34 @@ Here is a sample of single Spring configuration file to manage all state's trans
         <property name="evtManager" ref="customEvtManager" />
         <property name="saver" ref="cusomChangeSaver" />
      </bean>
+</beans>
+```
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:context="http://www.springframework.org/schema/context" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd
+            http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util.xsd">
+
+    <!-- Event manager and change saver (not mandatory) -->
+    <bean id="customEvtManager" class="org.yourproject.event.CustomEventManager" />
+
+    <bean id="voDiffDetector" class="org.volifecycle.event.impl.DiffDetectorImpl">
+    	<property name="evtManager" ref="customEvtManager" />
+    	<property name="propertyFilters">
+    		<list>
+    			<value>attribute1</value>
+    			<value>attribute2</value>
+    		</list>
+    	</property>
+    	
+    	<property name="classFilters">
+    		<list>
+    			<value>org.yourproject.vo.ValueObject</value>
+    			<value>org.yourproject.vo.SubValueObject</value>
+    		</list>
+    	</property>
+    </bean>
 </beans>
 ```
