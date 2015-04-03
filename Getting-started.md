@@ -66,9 +66,9 @@
 
 ## Spring integration sample
 
-### Managing state's transitions for a single type of value object
+### Managing states's transitions for a value object
 
-Here is a sample of single Spring configuration file to manage all state's transitions for a single type of value object:
+Here is a sample of single Spring configuration file to manage all states's transitions for a single type of value object:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
