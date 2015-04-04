@@ -64,7 +64,7 @@
         - Type of event (failure, ...)
         - Custom message
     + `Log4jEventManagerImpl` (1.0.0): this class is the default used implementation of `EventManager` (with a log4j debug trace only);
-    + `DiffDetectorImpl` (1.1.0-SNAPSHOT) : this is a bean which can be instantiated in order to compare and save all differences between both versions of a value object (and his children) with an implementation of `EventManager`.
+    + `DiffDetectorImpl` (1.1.1-SNAPSHOT) : this is a bean which can be instantiated in order to compare and save all differences between both versions of a value object (and his children) with an implementation of `EventManager`.
 
 ## Spring integration sample
 
@@ -156,7 +156,7 @@ Here is a sample of single Spring configuration file to manage all states's tran
 
 ### Managing diff detector on both version of a value object
 
-Here is a sample of single Spring configuration file to manage diff detector on both version of a value object (available on 1.1.0-SNAPSHOT version):
+Here is a sample of single Spring configuration file to manage diff detector on both version of a value object (available on 1.1.1-SNAPSHOT version):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -168,19 +168,33 @@ Here is a sample of single Spring configuration file to manage diff detector on 
     <!-- Event manager and change saver (not mandatory) -->
     <bean id="customEvtManager" class="org.yourproject.event.CustomEventManager" />
 
+	<!-- listeners -->
+	<bean id="valueObjectListener" class="org.volifecycle.event.ClassListener">
+		<property name="className" value="org.yourproject.vo.ValueObject" />
+		<property name="properties">
+			<list>
+				<value>code</value>
+				<value>label</value>
+			</list>
+		</property>
+	</bean>
+	
+	<bean id="subValueObjectListener" class="org.volifecycle.event.ClassListener">
+		<property name="className" value="org.yourproject.vo.SubValueObject" />
+		<property name="properties">
+			<list>
+				<value>something</value>
+			</list>
+		</property>
+	</bean>
+
+	<!--  diff detector bean -->
     <bean id="voDiffDetector" class="org.volifecycle.event.impl.DiffDetectorImpl">
     	<property name="evtManager" ref="customEvtManager" />
-    	<property name="propertyFilters">
+    	<property name="classListeners">
     		<list>
-    			<value>attribute1</value>
-    			<value>attribute2</value>
-    		</list>
-    	</property>
-    	
-    	<property name="classFilters">
-    		<list>
-    			<value>org.yourproject.vo.ValueObject</value>
-    			<value>org.yourproject.vo.SubValueObject</value>
+    			<ref bean="valueObjectListener" />
+    			<ref bean="subValueObjectListener" />
     		</list>
     	</property>
     </bean>
