@@ -8,7 +8,7 @@
     + [Main components](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#main-components)
     + [Spring integration sample](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#spring-integration-sample)
         - [Managing states's transitions for a value object](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#managing-statess-transitions-for-a-value-object)
-        - [Managing diff detector on both version of a value object](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#managing-diff-detector-on-both-version-of-a-value-object)
+        - [Managing diff detector on both versions of a value object](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#managing-diff-detector-on-both-versions-of-a-value-object)
 
 # Installation with maven
 
@@ -154,9 +154,9 @@ Here is a sample of single Spring configuration file to manage all states's tran
 </beans>
 ```
 
-### Managing diff detector on both version of a value object
+### Managing diff detector on both versions of a value object
 
-Here is a sample of single Spring configuration file to manage diff detector on both version of a value object (available on 1.1.1-SNAPSHOT version):
+Here is a sample of single Spring configuration file to manage diff detector on both versions of a value object (available on 1.1.1-SNAPSHOT version):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
