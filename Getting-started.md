@@ -226,10 +226,10 @@ public interface DiffDetectorRepository<T, I extends Serializable> extends JpaSp
     /**
      * New implementation of saveAndFlush with parent informations
      */
-    default T saveAndFlush(I id, String idParent, String typeParent, T entity, DiffDetector<T, LifeCycleAdapter<T>> detector) {
+    default T saveAndFlush(I id, String parentId, String parentType, T entity, DiffDetector<T, LifeCycleAdapter<T>> detector) {
         T previous = (T) findOne(id);
         if (null != detector) {
-            detector.compare(previous, entity, idParent, typeParent);
+            detector.compare(previous, entity, parentId, parentType);
         }
         return saveAndFlush(entity);
     }
