@@ -200,3 +200,46 @@ Here is a sample of single Spring configuration file to manage diff detector on 
     </bean>
 </beans>
 ```
+
+## Code examples
+
+```java
+import java.io.Serializable;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
+import org.volifecycle.event.DiffDetector;
+import org.volifecycle.lifecycle.LifeCycleAdapter;
+
+/**
+ * Custom repository with diffDetector information saving
+ * 
+ * @author Idriss Neumann <neumann.idriss@gmail.com>
+ *
+ * @param <T> entity type
+ * @param <I> id type
+ */
+public interface DiffDetectorRepository<T, I extends Serializable> extends JpaSpecificationExecutor<T>, JpaRepository<T, I> {
+    /**
+     * New implementation of saveAndFlush with parent informations
+     */
+    default T saveAndFlush(I id, String idParent, String typeParent, T entity, DiffDetector<T, LifeCycleAdapter<T>> detector) {
+        T previous = (T) findOne(id);
+        if (null != detector) {
+            detector.compare(previous, entity, idParent, typeParent);
+        }
+        return saveAndFlush(entity);
+    }
+
+    /**
+     * New implementation of saveAndFlush
+     */
+    default T saveAndFlush(I id, T entity, DiffDetector<T, LifeCycleAdapter<T>> detector) {
+        T previous = (T) findOne(id);
+        if (null != detector) {
+            detector.compare(previous, entity);
+        }
+        return saveAndFlush(entity);
+    }
+}
+```
