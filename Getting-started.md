@@ -10,6 +10,7 @@
         - [Managing states's transitions for a value object](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#managing-statess-transitions-for-a-value-object)
         - [Managing diff detector on both versions of a value object](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#managing-diff-detector-on-both-versions-of-a-value-object)
     + [Code examples](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#code-examples)
+        - [Diff dectector implementation with JPA repository](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#diff-dectector-implementation-with-jpa-repository)
 
 # Installation with maven
 
@@ -204,7 +205,9 @@ Here is a sample of single Spring configuration file to manage diff detector on 
 
 ## Code examples
 
-### Diff dectector implementation on JPA repository
+This examples are provided for JEE projects using Spring and JPA/Hibernate.
+
+### Diff dectector implementation with JPA repository
 
 Here is an example of repository with new implementations of `saveAndFlush` method:
 * You could extends this interface with your own repositories and use @Repository annotation;
