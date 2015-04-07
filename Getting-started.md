@@ -211,7 +211,7 @@ This examples are provided for JEE projects using Spring and JPA/Hibernate.
 
 Here is an example of repository with new implementations of `saveAndFlush` method:
 * You could extends this interface with your own repositories and use @Repository annotation;
-* This interface is Java 8 compliant with default methods. In lower versions of Java, you can extends [SimpleJpaRepository](http://docs.spring.io/spring-data/jpa/docs/current/api/org/springframework/data/jpa/repository/support/SimpleJpaRepository.html) or use [Hibernate interceptor](https://docs.jboss.org/hibernate/orm/3.3/reference/en/html/events.html) instead.
+* This interface is Java 8 compliant with default methods. In lower versions of Java, you can extends [SimpleJpaRepository](http://docs.spring.io/spring-data/jpa/docs/current/api/org/springframework/data/jpa/repository/support/SimpleJpaRepository.html) or use [Hibernate interceptors](https://docs.jboss.org/hibernate/orm/3.3/reference/en/html/events.html) instead.
 
 ```java
 import java.io.Serializable;
