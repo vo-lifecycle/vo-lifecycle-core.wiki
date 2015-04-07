@@ -9,6 +9,7 @@
     + [Spring integration sample](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#spring-integration-sample)
         - [Managing states's transitions for a value object](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#managing-statess-transitions-for-a-value-object)
         - [Managing diff detector on both versions of a value object](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#managing-diff-detector-on-both-versions-of-a-value-object)
+    + [Code examples](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#Code-examples)
 
 # Installation with maven
 
@@ -202,6 +203,8 @@ Here is a sample of single Spring configuration file to manage diff detector on 
 ```
 
 ## Code examples
+
+Here is an example of repository with re-implementation of saveAndFlush method (with Java 8 default methods in interfaces):
 
 ```java
 import java.io.Serializable;
