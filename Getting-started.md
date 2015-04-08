@@ -279,8 +279,8 @@ public class CustomEventManager implements EventManager {
      * {@inheritDoc}
      */
     @Override
-    public void logEvent(Event oe) {
-        YourEntity target = dozerBeanMapper.map(oe, YourEntity.class);
+    public void logEvent(Event src) {
+        YourEntity target = dozerBeanMapper.map(src, YourEntity.class);
         repository.save(target);
     }
 }
