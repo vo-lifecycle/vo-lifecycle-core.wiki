@@ -11,7 +11,7 @@
         - [Managing diff detector on both versions of a value object](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#managing-diff-detector-on-both-versions-of-a-value-object)
     + [Code examples](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#code-examples)
         - [Diff dectector implementation with JPA repository](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#diff-dectector-implementation-with-jpa-repository)
-        - Implementation of EventManager with JPA/Repository and Dozer
+        - [Implementation of EventManager with JPA/Repository and Dozer](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#implementation-of-eventmanager-with-jparepository-and-dozer)
 
 # Installation with maven
 
