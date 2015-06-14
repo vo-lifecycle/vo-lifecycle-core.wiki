@@ -23,6 +23,6 @@ You may obtain a copy of the License at [http://www.apache.org/licenses/LICENSE-
 
 # See also
 
-* [VO LifeCycle download page](http://idrissneumann.github.io/vo-lifecycle/)
+* [VO LifeCycle download page](http://vo-lifecycle.github.io/vo-lifecycle-core/)
 * [Getting started](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started)
 * [Contributions](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Contributions)
