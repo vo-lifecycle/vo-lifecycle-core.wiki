@@ -1,17 +1,17 @@
 # Table of content
 
-* [Table of content](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#table-of-content)
-* [Installation with maven](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#installation-with-maven)
-    + [Maven repository](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#maven-repository)
-    + [Maven dependency](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#maven-dependency)
-* [How to use](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#how-to-use)
-    + [Main components](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#main-components)
-    + [Spring integration sample](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#spring-integration-sample)
-        - [Managing states's transitions for a value object](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#managing-statess-transitions-for-a-value-object)
-        - [Managing diff detector on both versions of a value object](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#managing-diff-detector-on-both-versions-of-a-value-object)
-    + [Code examples](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#code-examples)
-        - [Diff dectector implementation with JPA repository](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#diff-dectector-implementation-with-jpa-repository)
-        - [Implementation of EventManager with JPA/Repository and Dozer](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started#implementation-of-eventmanager-with-jparepository-and-dozer)
+* [Table of content](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#table-of-content)
+* [Installation with maven](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#installation-with-maven)
+    + [Maven repository](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#maven-repository)
+    + [Maven dependency](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#maven-dependency)
+* [How to use](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#how-to-use)
+    + [Main components](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#main-components)
+    + [Spring integration sample](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#spring-integration-sample)
+        - [Managing states's transitions for a value object](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#managing-statess-transitions-for-a-value-object)
+        - [Managing diff detector on both versions of a value object](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#managing-diff-detector-on-both-versions-of-a-value-object)
+    + [Code examples](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#code-examples)
+        - [Diff dectector implementation with JPA repository](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#diff-dectector-implementation-with-jpa-repository)
+        - [Implementation of EventManager with JPA/Repository and Dozer](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#implementation-of-eventmanager-with-jparepository-and-dozer)
 
 # Installation with maven
 
@@ -20,7 +20,7 @@
 ```xml
 <repository>
     <id>vo-lifecycle-mvn-repo</id>
-    <url>https://raw.github.com/idrissneumann/vo-lifecycle/mvn-repo/</url>
+    <url>https://raw.github.com/vo-lifecycle/vo-lifecycle-core/mvn-repo/</url>
     <snapshots>
         <enabled>true</enabled>
         <updatePolicy>always</updatePolicy>
