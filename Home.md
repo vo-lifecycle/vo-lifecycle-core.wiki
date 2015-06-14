@@ -1,9 +1,9 @@
 # Table of content
 
-* [Table of content](https://github.com/idrissneumann/vo-lifecycle/wiki#table-of-content)
-* [Overview](https://github.com/idrissneumann/vo-lifecycle/wiki#overview)
-* [License](https://github.com/idrissneumann/vo-lifecycle/wiki#license)
-* [See also](https://github.com/idrissneumann/vo-lifecycle/wiki#see-also)
+* [Table of content](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki#table-of-content)
+* [Overview](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki#overview)
+* [License](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki#license)
+* [See also](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki#see-also)
 
 # Overview
 
@@ -24,6 +24,5 @@ You may obtain a copy of the License at [http://www.apache.org/licenses/LICENSE-
 # See also
 
 * [VO LifeCycle download page](http://idrissneumann.github.io/vo-lifecycle/)
-* [Getting started](https://github.com/idrissneumann/vo-lifecycle/wiki/Getting-started)
-* [Contributions](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions)
-
+* [Getting started 1.X.X](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started)
+* [Contributions](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Contributions)
