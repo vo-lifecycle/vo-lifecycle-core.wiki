@@ -1,14 +1,14 @@
 # Table of content
 
-* [Table of content](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions#table-of-content)
-* [Importing the project with Eclipse](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions#importing-the-project-with-eclipse)
-* [Maven deployment](https://github.com/idrissneumann/vo-lifecycle/wiki/Contributions#maven-deployment)
+* [Table of content](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Contributions#table-of-content)
+* [Importing the project with Eclipse](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Contributions#importing-the-project-with-eclipse)
+* [Maven deployment](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Contributions#maven-deployment)
 
 # Importing the project with Eclipse
 
 * Start eclipse
 * Select `File > Import > Git > Projects from Git > Clone URI`
-* Put the following URI on the URI field: https://github.com/idrissneumann/vo-lifecycle/
+* Put the following URI on the URI field: https://github.com/vo-lifecycle/vo-lifecycle-core/
 * If you don't have an allowed github user, keep the User and Password fields empty
 * Click on `Next > Next`
 * Choose `Import as general project`
