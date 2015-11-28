@@ -43,11 +43,12 @@
 ## Main components
 
 * `org.volifecycle.lifecycle` components:
-    + `LifeCycleCheckerImpl` (1.0.0): this class is an abstract class which can be extended in order to write a validation state change condition;
-    + `LifeCycleTransitionImpl` (1.0.0): this class is a bean which represents a transition (change of one state to another) with a target state and a collection of `LifeCycleCheckerImpl`;
-    + `LifeCycleStateImpl` (1.0.0): this class is a bean which represents a value object state and which can be instantiated with a collection of `LifeCycleTransitionImpl`;
-    + `LifeCycleManagerImpl` (1.0.0): this class is a bean which can be instantiated with a collection of `LifeCycleStateImpl` and which can be used to run a requested transition;
-    + `LifeCycleChangeSaver` (1.0.0): this interface should be implemented in order to save success transition with the following information:
+    + `LifeCycleSimpleActionImpl`: this class implements `LifeCycleAction` and is an abstract class which can be extended in order to write a validation state change condition or other workflow's step;
+    + `LifeCycleTransitionImpl`: this class implements `LifeCycleTransition` and is a bean which represents a transition (change of one state to another) with a target state and a collection of `LifeCycleAction`;
+    + `LifeCycleCompositeActionImpl`: this class implements `LifeCycleAction` and is provided to represents one of output states when a transition allows multiple output states. This class contains a set of `LifeCycleSimpleActionImpl`.
+    + `LifeCycleStateImpl`: this class implements `LifeCycleState` and is a bean which represents a value object state and which can be instantiated with a collection of `LifeCycleTransitionImpl`;
+    + `LifeCycleManagerImpl`: this class implements `LifeCycleManager` and is a bean which can be instantiated with a collection of `LifeCycleState` and which can be used to run a requested transition;
+    + `LifeCycleChangeSaver`: this interface should be implemented in order to save success transition with the following information:
         - LifeCycle id
         - Transition id
         - Value object id
@@ -55,19 +56,19 @@
         - Date of change
         - State in (state before transition)
         - State out (state after transition)
-    + `Log4jLifeCycleChangeSaverImpl` (1.0.0): this class is the default used implementation of `LifeCycleChangeSaver` (with a log4j debug trace only).
+    + `LogLifeCycleChangeSaverImpl`: this class is the default used implementation of `LifeCycleChangeSaver` (with a slf4j info trace only).
 * `org.volifecycle.transco` components: 
-    + `TranscoImpl` (1.0.0): this class is an implementation of `java.util.map` which allow us to use a two-way hash table.
+    + `TranscoImpl`: this class is an implementation of `Transco` (which extends `java.util.map`) and allows us to use a bidirectional hash table.
 * `org.volifecycle.event` components:
-    + `EventManager` (1.0.0): this interface should be implemented in order to save some event (validation failure for example) with the following information:
+    + `EventManager`: this interface should be implemented in order to save some event (validation failure for example) with the following information:
         - Actor which is responsible for this event
         - Date of event
         - Value object (which is affected by the event) id
         - Value object (which is affected by the event) type
         - Type of event (failure, ...)
         - Custom message
-    + `Log4jEventManagerImpl` (1.0.0): this class is the default used implementation of `EventManager` (with a log4j debug trace only);
-    + `DiffDetectorImpl` (1.1.1) : this is a bean which can be instantiated in order to compare and save all differences between both versions of a value object (and his children) with an implementation of `EventManager`.
+    + `LogEventManagerImpl`: this class is the default used implementation of `EventManager` (with a slf4j info trace only);
+    + `DiffDetectorImpl`: this is a bean which can be instantiated in order to compare and save all differences between both versions of a value object (and his children) with an implementation of `EventManager`.
 
 ## Spring integration sample
 
