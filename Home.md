@@ -10,7 +10,8 @@
 VO LifeCycle is a value object lifecycle framework. 
 
 This framework can be used in order to:
-* manage the state changes of a "business object" (or "value object") in a single configuration file;
+* design a complete workflow with action steps and validation steps in a single configuration file;
+* manage the state changes of a "business object" (or "value object") in that configuration file;
 * set (add or remove) validation conditions to change the value object states in that configuration file;
 * intercept the events (failed or forced verification for example) to log these events in a database or something else;
 * intercept the state changes chronologically in a database or something else.
