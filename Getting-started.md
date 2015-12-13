@@ -71,7 +71,7 @@
     + `LogEventManagerImpl`: this class is the default used implementation of `EventManager` (with a slf4j info trace only);
     + `DiffDetectorImpl`: this is a bean which can be instantiated in order to compare and save all differences between both versions of a value object (and his children) with an implementation of `EventManager`.
 
-## BPMN to vo-lifecyle
+## BPMN to VO LifeCycle
 
 ![](https://github.com/vo-lifecycle/documentation-resources/blob/master/images/bpmn-convert-v1.png)
 
