@@ -121,7 +121,7 @@ Here is a sample of single Spring configuration file to manage all states's tran
 
     <bean id="actionCompositeCase2" class="org.volifecycle.lifecycle.impl.LifeCycleCompositeActionImpl">
         <property name="id" value="actionCompositeCase2" />
-        <property name="description" value="Case 1 : date isn't valid" />
+        <property name="description" value="Case 2 : date isn't valid" />
         <property name="targetState" value="STATE3" />
 
         <!-- Opérations de vérification -->
