@@ -74,7 +74,7 @@
 
 ### Managing states's transitions for a value object
 
-Here is a sample of single Spring configuration file to manage all states's transitions for a single type of value object (available on 1.0.0 version):
+Here is a sample of single Spring configuration file to manage all states's transitions for a single type of value object:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -100,25 +100,56 @@ Here is a sample of single Spring configuration file to manage all states's tran
     <!-- Adapters declarations -->
     <bean id="vo1Adapter" class="org.yourproject.adapter.VO1Adapter" />
 
-    <!-- Checkers declarations -->
-    <bean id="checkerDateValidated" class="org.yourproject.checkers.IsDateValidated">
-        <property name="id" value="IS_ACCEPTED" />
+    <!-- Actions declarations -->
+    <bean id="actionCheckDateValidated" class="org.yourproject.actions.CheckIsDateValidated">
+        <property name="id" value="actionCheckDateValidated" />
         <property name="description" value="Assert : the object have got a setted validation date" />
     </bean>
 
+    <bean id="actionCompositeCase1" class="org.volifecycle.lifecycle.impl.LifeCycleCompositeActionImpl">
+        <property name="id" value="actionCompositeCase1" />
+        <property name="description" value="Case 1 : date is valid" />
+        <property name="targetState" value="STATE2" />
+
+        <!-- Opérations de vérification -->
+        <property name="actions">
+            <list>
+                <ref bean="actionCheckDateValidated" />
+            </list>
+        </property>
+    </bean>
+
+    <bean id="actionCompositeCase2" class="org.volifecycle.lifecycle.impl.LifeCycleCompositeActionImpl">
+        <property name="id" value="actionCompositeCase2" />
+        <property name="description" value="Case 1 : date isn't valid" />
+        <property name="targetState" value="STATE3" />
+
+        <!-- Opérations de vérification -->
+        <property name="actions">
+            <list>
+            </list>
+        </property>
+    </bean>
+
     <!-- Transitions declarations -->
-    <bean id="transitionToState2" class="org.volifecycle.lifecycle.impl.LifeCycleTransitionImpl">
+    <bean id="transitionToState2OrState3" class="org.volifecycle.lifecycle.impl.LifeCycleTransitionImpl">
         <!-- Type and description -->
         <property name="type" value="manual" />
         <property name="description" value="Change to STATE2" />
 
         <!-- Target state -->
-        <property name="target" value="STATE2" />
-
-        <!-- Checkers -->
-        <property name="checkers">
+        <property name="targetStates">
             <list>
-                <ref bean="checkerDateValidated" />
+                <value>STATE2</value>
+                <value>STATE3</value>
+            </list>
+        </property>
+
+        <!-- Actions/checkers -->
+        <property name="actions">
+            <list>
+                <ref bean="actionCompositeCase1" />
+                <ref bean="actionCompositeCase2" />
             </list>
         </property>
     </bean>
@@ -132,7 +163,31 @@ Here is a sample of single Spring configuration file to manage all states's tran
         <!-- Transitions by state id -->
         <property name="transitionsById">
             <map key-type="java.lang.String" value-type="org.volifecycle.lifecycle.impl.LifeCycleTransitionImpl">
-                <entry key="STATE2" value-ref="transitionToState2" />
+                <entry key="TR_ST2_OR_ST3" value-ref="transitionToState2OrState3" />
+            </map>
+        </property>
+    </bean>
+
+    <bean id="STATE2" class="org.volifecycle.lifecycle.impl.LifeCycleStateImpl">
+        <!-- Id and description -->
+        <property name="id" value="STATE2" />
+        <property name="description" value="State 2" />
+
+        <!-- Transitions by state id -->
+        <property name="transitionsById">
+            <map key-type="java.lang.String" value-type="org.volifecycle.lifecycle.impl.LifeCycleTransitionImpl">
+            </map>
+        </property>
+    </bean>
+
+    <bean id="STATE3" class="org.volifecycle.lifecycle.impl.LifeCycleStateImpl">
+        <!-- Id and description -->
+        <property name="id" value="STATE3" />
+        <property name="description" value="State 3" />
+
+        <!-- Transitions by state id -->
+        <property name="transitionsById">
+            <map key-type="java.lang.String" value-type="org.volifecycle.lifecycle.impl.LifeCycleTransitionImpl">
             </map>
         </property>
     </bean>
@@ -148,6 +203,8 @@ Here is a sample of single Spring configuration file to manage all states's tran
         <property name="statesById">
             <map key-type="java.lang.String" value-type="org.volifecycle.lifecycle.impl.LifeCycleStateImpl">
                 <entry key="STATE1" value-ref="STATE1" />
+                <entry key="STATE2" value-ref="STATE2" />
+                <entry key="STATE3" value-ref="STATE3" />
             </map>
         </property>
 
@@ -160,7 +217,7 @@ Here is a sample of single Spring configuration file to manage all states's tran
 
 ### Managing diff detector on both versions of a value object
 
-Here is a sample of single Spring configuration file to manage diff detector on both versions of a value object (available on 1.1.1-SNAPSHOT version):
+Here is a sample of single Spring configuration file to manage diff detector on both versions of a value object:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
