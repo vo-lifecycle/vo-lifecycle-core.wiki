@@ -6,6 +6,7 @@
     + [Maven dependency](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#maven-dependency)
 * [How to use](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#how-to-use)
     + [Main components](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#main-components)
+    + [BPMN to VO LifeCycle](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#bpmn-to-vo-lifecyle)
     + [Spring integration sample](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#spring-integration-sample)
         - [Managing states's transitions for a value object](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#managing-statess-transitions-for-a-value-object)
         - [Managing diff detector on both versions of a value object](https://github.com/vo-lifecycle/vo-lifecycle-core/wiki/Getting-started#managing-diff-detector-on-both-versions-of-a-value-object)
