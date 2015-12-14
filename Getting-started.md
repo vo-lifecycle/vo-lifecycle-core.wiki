@@ -76,11 +76,11 @@
 ![](https://github.com/vo-lifecycle/documentation-resources/blob/master/images/bpmn-convert-v2.png)
 
 * First case (blue case):
-    + 1 transition
+    + 1 transition (`LifeCycleTransitionImpl`)
     + 3 simple actions (`? extends LifeCycleSimpleActionImpl`): C1, C2, C3 which returns "true" or "false"
     + only one target state "ETAT 1"
 * Second case (black case):
-    + 1 transition with two target states ("STATE 1" and "STATE 2")
+    + 1 transition (`LifeCycleTransitionImpl`) with two target states ("STATE 1" and "STATE 2")
     + 1 composite action (`LifeCycleCompositeActionImpl`) with:
         - the target state "STATE 2"
         - 4 simple actions (`? extends LifeCycleSimpleActionImpl`): C1, C2, C3, C4
@@ -92,7 +92,11 @@
 
 ### Managing states's transitions for a value object
 
-Here is a sample of single Spring configuration file to manage all states's transitions for a single type of value object:
+Here is a BPMN case:
+
+![](https://github.com/vo-lifecycle/documentation-resources/blob/master/images/bpmn-spring-sample-v1.png)
+
+Here is a sample of single Spring configuration file to manage all states's transitions for this case:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
