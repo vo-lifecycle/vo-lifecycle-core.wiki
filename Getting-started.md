@@ -73,20 +73,20 @@
 
 ## BPMN to VO LifeCycle
 
-![](https://github.com/vo-lifecycle/documentation-resources/blob/master/images/bpmn-convert-v1.png)
+![](https://github.com/vo-lifecycle/documentation-resources/blob/master/images/bpmn-convert-v2.png)
 
 * First case (blue case):
     + 1 transition
-    + 3 simple actions (C1, C2, C3) which returns "true" or "false"
+    + 3 simple actions (`? extends LifeCycleSimpleActionImpl`): C1, C2, C3 which returns "true" or "false"
     + only one target state "ETAT 1"
 * Second case (black case):
-    + 1 transition with two target states ("ETAT 1" and "ETAT 2")
-    + 1 composite action with:
-        - the target state "ETAT 2"
-        - 4 simple actions (C1, C2, C3, C4)
-    + 1 composite action with:
-        - the target state "ETAT 3"
-        - 3 simple actions (C1, C2, C3), !C4 is implicit
+    + 1 transition with two target states ("STATE 1" and "STATE 2")
+    + 1 composite action (`LifeCycleCompositeActionImpl`) with:
+        - the target state "STATE 2"
+        - 4 simple actions (`? extends LifeCycleSimpleActionImpl`): C1, C2, C3, C4
+    + 1 composite action (`LifeCycleCompositeActionImpl`) with:
+        - the target state "STATE 3"
+        - 3 simple actions (`? extends LifeCycleSimpleActionImpl`): C1, C2, C3 (!C4 is implicit)
 
 ## Spring integration sample
 
