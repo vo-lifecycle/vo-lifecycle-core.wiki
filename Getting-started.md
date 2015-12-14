@@ -107,6 +107,7 @@ Here is a sample of single Spring configuration file to manage all states's tran
             <map key-type="java.lang.String" value-type="java.lang.String">
                 <entry key="STATE1" value="{id in database}" />
                 <entry key="STATE2" value="{id in database}" />
+                <entry key="STATE3" value="{id in database}" />
             </map>
         </property>
     </bean>
