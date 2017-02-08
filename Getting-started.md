@@ -335,13 +335,13 @@ public interface DiffDetectorRepository<T, I extends Serializable> extends JpaSp
     }
 }
 ```
-### Implementation of EventManager with JPA/Repository and Dozer
+### Implementation of EventManager with JPA/Repository
 
 ```java
-import org.dozer.DozerBeanMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.volifecycle.event.EventManager;
 import org.volifecycle.event.vo.Event;
+import org.volifecycle.utils.BeanMapperFactory;
 
 /**
  * Example of implementation of EventManager
@@ -352,16 +352,13 @@ import org.volifecycle.event.vo.Event;
 public class CustomEventManager implements EventManager {
     @Autowired
     private YourRepository repository;
-	
-	@Autowired
-    private DozerBeanMapper dozerBeanMapper;
 
     /**
      * {@inheritDoc}
      */
     @Override
     public void logEvent(Event src) {
-        YourEntity target = dozerBeanMapper.map(src, YourEntity.class);
+        YourEntity target = BeanMapperFactory.getInstance().map(src, YourEntity.class);
         repository.save(target);
     }
 }
