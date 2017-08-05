@@ -78,7 +78,7 @@
 * First case (blue case):
     + 1 transition (`LifeCycleTransitionImpl`)
     + 3 simple actions (`? extends LifeCycleSimpleActionImpl`): C1, C2, C3 which returns "true" or "false"
-    + only one target state "ETAT 1"
+    + only one target state "STATE 1"
 * Second case (black case):
     + 1 transition (`LifeCycleTransitionImpl`) with two target states ("STATE 1" and "STATE 2")
     + 1 composite action (`LifeCycleCompositeActionImpl`) with:
