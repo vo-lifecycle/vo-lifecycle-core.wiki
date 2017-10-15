@@ -215,8 +215,7 @@ Here is a sample of single Spring configuration file to manage all states's tran
         </property>
     </bean>
 
-    <!-- Lifecycle managers declaration -->
-
+     <!-- Lifecycle managers declaration -->
      <bean id="vo1LifeCycleManager" class="org.volifecycle.lifecycle.impl.LifeCycleManagerImpl">
         <!-- Id and description -->
         <property name="id" value="VO1_LIFECYCLE" />
