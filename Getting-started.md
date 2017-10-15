@@ -272,7 +272,7 @@ Here is a sample of single Spring configuration file to manage diff detector on 
 		</property>
 	</bean>
 
-	<!--  diff detector bean -->
+    <!--  diff detector bean -->
     <bean id="voDiffDetector" class="org.volifecycle.event.impl.DiffDetectorImpl">
     	<property name="evtManager" ref="customEvtManager" />
     	<property name="classListeners">
